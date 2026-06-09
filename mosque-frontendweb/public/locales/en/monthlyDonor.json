@@ -1,0 +1,21 @@
+{
+  "monthly_dues": "Monthly Dues",
+  "your_calendar": "Your payment calendar",
+  "paid": "Paid",
+  "unpaid": "Unpaid",
+  "advance": "Advance",
+  "total_paid": "Total Paid",
+  "pay_now": "Pay Now",
+  "confirm_payment": "Confirm Payment",
+  "amount_bdt": "Amount (BDT)",
+  "monthly_dues_for": "Monthly dues for",
+  "no_amount_set": "No amount set",
+  "no_records_for_year": "No records for {{year}}",
+  "no_records_description": "Monthly dues haven't been set up for this year yet.",
+  "dues_paid_success": "{{month}} dues paid successfully!",
+  "pay_dues_title": "Pay {{month}} {{year}} Dues",
+  "cash": "Cash",
+  "bkash": "bKash",
+  "nagad": "Nagad",
+  "bank": "Bank Transfer"
+}

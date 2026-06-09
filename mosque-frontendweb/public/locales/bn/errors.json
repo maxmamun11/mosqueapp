@@ -1,0 +1,13 @@
+{
+  "required_field": "এই ঘরটি পূরণ করা আবশ্যিক",
+  "invalid_email": "অবৈধ ইমেইল ঠিকানা",
+  "payment_failed": "পেমেন্ট ব্যর্থ হয়েছে",
+  "month_already_paid": "এই মাসের চাঁদা ইতোমধ্যে পরিশোধিত",
+  "slot_not_available": "স্লট উপলব্ধ নেই",
+  "login_failed": "লগইন ব্যর্থ হয়েছে",
+  "registration_failed": "নিবন্ধন ব্যর্থ হয়েছে",
+  "failed": "কিছু একটা ভুল হয়েছে",
+  "upload_failed": "আপলোড ব্যর্থ হয়েছে",
+  "booking_failed": "বুকিং ব্যর্থ হয়েছে",
+  "cannot_delete_self": "নিজের অ্যাকাউন্ট মুছতে পারবেন না"
+}

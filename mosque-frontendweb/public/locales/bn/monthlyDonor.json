@@ -1,0 +1,21 @@
+{
+  "monthly_dues": "মাসিক চাঁদা",
+  "your_calendar": "আপনার পরিশোধের ক্যালেন্ডার",
+  "paid": "পরিশোধিত",
+  "unpaid": "অপরিশোধিত",
+  "advance": "অগ্রিম",
+  "total_paid": "মোট পরিশোধ",
+  "pay_now": "এখনই পরিশোধ করুন",
+  "confirm_payment": "পরিশোধ নিশ্চিত করুন",
+  "amount_bdt": "পরিমাণ (টাকা)",
+  "monthly_dues_for": "মাসিক চাঁদা",
+  "no_amount_set": "পরিমাণ নির্ধারিত হয়নি",
+  "no_records_for_year": "{{year}} সালের কোনো রেকর্ড নেই",
+  "no_records_description": "এই বছরের জন্য মাসিক চাঁদা এখনো নির্ধারিত হয়নি।",
+  "dues_paid_success": "{{month}} মাসের চাঁদা সফলভাবে পরিশোধিত হয়েছে!",
+  "pay_dues_title": "{{month}} {{year}} মাসের চাঁদা পরিশোধ",
+  "cash": "নগদ",
+  "bkash": "বিকাশ",
+  "nagad": "নগদ",
+  "bank": "ব্যাংক ট্রান্সফার"
+}

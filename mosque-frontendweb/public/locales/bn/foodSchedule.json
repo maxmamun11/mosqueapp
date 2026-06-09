@@ -1,0 +1,27 @@
+{
+  "food_schedule": "খাবার সূচি",
+  "sponsor_subtitle": "সম্প্রদায়ের জন্য একটি খাবার স্পনসর করুন (পরবর্তী ৩০ দিন)",
+  "no_upcoming_schedules": "কোনো আসন্ন সূচি নেই",
+  "sponsor_this_meal": "এই খাবার স্পনসর করুন",
+  "sponsored_by": "{{name}} কর্তৃক স্পনসরিত",
+  "available": "উপলব্ধ",
+  "booking_confirmed": "বুকিং নিশ্চিত হয়েছে! পেমেন্টের অপেক্ষায়।",
+  "confirm_sponsorship": "স্পনসরশিপ নিশ্চিত করুন",
+  "payment_info": "আপনার পেমেন্ট সম্প্রদায়ের জন্য এই খাবার স্পনসর করবে। প্রতিটি খাবারের জন্য নির্ধারিত পরিমাণ প্রযোজ্য।",
+  "sponsor_dialog_title": "{{mealType}} স্পনসর — {{date}}",
+  "imam": "ইমাম",
+
+  "breakfast": "সকালের নাস্তা",
+  "lunch": "দুপুরের খাবার",
+  "dinner": "রাতের খাবার",
+
+  "pending": "অপেক্ষমাণ",
+  "confirmed": "নিশ্চিত",
+  "completed": "সম্পন্ন",
+  "cancelled": "বাতিল",
+  "open": "উন্মুক্ত",
+  "missed": "বাদ পড়েছে",
+
+  "bkash": "বিকাশ",
+  "nagad": "নগদ"
+}

@@ -1,0 +1,18 @@
+{
+  "committee_members": "Committee Members",
+  "mosque_committee": "Mosque management committee",
+  "add_member": "Add Member",
+  "edit_member": "Edit Member",
+  "no_members": "No committee members yet",
+  "full_name": "Full Name",
+  "position": "Position",
+  "phone": "Phone",
+  "email": "Email",
+  "display_order": "Display Order",
+  "update": "Update",
+  "member_added": "Member added",
+  "member_updated": "Updated",
+  "member_removed": "Removed",
+  "name_placeholder": "Abdul Rahman",
+  "position_placeholder": "President, Secretary..."
+}

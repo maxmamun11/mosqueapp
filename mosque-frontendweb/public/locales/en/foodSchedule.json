@@ -1,0 +1,27 @@
+{
+  "food_schedule": "Food Schedule",
+  "sponsor_subtitle": "Sponsor a meal for the community (next 30 days)",
+  "no_upcoming_schedules": "No upcoming schedules",
+  "sponsor_this_meal": "Sponsor This Meal",
+  "sponsored_by": "Sponsored by {{name}}",
+  "available": "Available",
+  "booking_confirmed": "Booking confirmed! Awaiting payment.",
+  "confirm_sponsorship": "Confirm Sponsorship",
+  "payment_info": "Your payment will sponsor this meal for the community. The amount is fixed per meal schedule.",
+  "sponsor_dialog_title": "Sponsor {{mealType}} — {{date}}",
+  "imam": "Imam",
+
+  "breakfast": "Breakfast",
+  "lunch": "Lunch",
+  "dinner": "Dinner",
+
+  "pending": "Pending",
+  "confirmed": "Confirmed",
+  "completed": "Completed",
+  "cancelled": "Cancelled",
+  "open": "Open",
+  "missed": "Missed",
+
+  "bkash": "bKash",
+  "nagad": "Nagad"
+}

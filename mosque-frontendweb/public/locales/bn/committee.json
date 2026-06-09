@@ -1,0 +1,18 @@
+{
+  "committee_members": "কমিটি সদস্যবৃন্দ",
+  "mosque_committee": "মসজিদ পরিচালনা কমিটি",
+  "add_member": "সদস্য যোগ করুন",
+  "edit_member": "সদস্য সম্পাদনা করুন",
+  "no_members": "এখনো কোনো কমিটি সদস্য নেই",
+  "full_name": "পূর্ণ নাম",
+  "position": "পদবি",
+  "phone": "ফোন",
+  "email": "ইমেইল",
+  "display_order": "প্রদর্শনের ক্রম",
+  "update": "আপডেট করুন",
+  "member_added": "সদস্য যোগ হয়েছে",
+  "member_updated": "আপডেট হয়েছে",
+  "member_removed": "সরানো হয়েছে",
+  "name_placeholder": "আব্দুর রহমান",
+  "position_placeholder": "সভাপতি, সম্পাদক..."
+}

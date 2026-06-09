@@ -1,0 +1,23 @@
+{
+  "finance_dashboard": "অর্থ ড্যাশবোর্ড",
+  "this_month_overview": "এই মাসের আর্থিক সারসংক্ষেপ",
+  "total_income": "মোট আয়",
+  "total_expense": "মোট ব্যয়",
+  "net_balance": "নেট ব্যালেন্স",
+  "income_minus_expense": "আয় − ব্যয়",
+  "transactions": "লেনদেন",
+  "income_expense_records": "আয় ও ব্যয়ের রেকর্ড",
+  "recent_transactions": "সাম্প্রতিক লেনদেন",
+  "add_transaction": "লেনদেন যোগ করুন",
+  "new_transaction": "নতুন লেনদেন",
+  "save_transaction": "লেনদেন সংরক্ষণ করুন",
+  "transaction_recorded": "লেনদেন নথিভুক্ত হয়েছে",
+  "no_transactions": "কোনো লেনদেন নেই",
+  "income": "আয়",
+  "expense": "ব্যয়",
+  "all_types": "সকল ধরন",
+  "description_optional": "বিবরণ (ঐচ্ছিক)",
+  "amount_bdt": "পরিমাণ (টাকা)",
+  "transactions_count": "{{count}}টি লেনদেন",
+  "category_placeholder": "যেমন: দান, বেতন, ইউটিলিটি"
+}

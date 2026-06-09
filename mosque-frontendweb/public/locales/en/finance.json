@@ -1,0 +1,23 @@
+{
+  "finance_dashboard": "Finance Dashboard",
+  "this_month_overview": "This month's financial overview",
+  "total_income": "Total Income",
+  "total_expense": "Total Expense",
+  "net_balance": "Net Balance",
+  "income_minus_expense": "Income − Expense",
+  "transactions": "Transactions",
+  "income_expense_records": "Income & expense records",
+  "recent_transactions": "Recent Transactions",
+  "add_transaction": "Add Transaction",
+  "new_transaction": "New Transaction",
+  "save_transaction": "Save Transaction",
+  "transaction_recorded": "Transaction recorded",
+  "no_transactions": "No transactions",
+  "income": "Income",
+  "expense": "Expense",
+  "all_types": "All Types",
+  "description_optional": "Description (optional)",
+  "amount_bdt": "Amount (BDT)",
+  "transactions_count": "{{count}} transactions",
+  "category_placeholder": "e.g. Donation, Salary, Utilities"
+}

@@ -1,0 +1,37 @@
+{
+  "donation_ledger": "Donation Ledger",
+  "recent_contributions": "Recent contributions to the mosque",
+  "all_donations": "All Donations",
+  "my_donations": "My Donations",
+  "donation_history": "Donation History",
+  "your_donation_history": "Your donation history",
+  "new_donation": "New Donation",
+  "donor": "Donor",
+  "donor_name": "Donor Name",
+  "amount_bdt": "Amount (BDT)",
+  "no_donations_yet": "No donations yet",
+  "submit_donation": "Submit Donation",
+  "donation_recorded": "Donation recorded!",
+  "general_donation_placeholder": "General donation",
+
+  "monthly_donation": "Monthly Donation",
+  "food_sponsorship": "Food Sponsorship",
+  "general_donation": "General Donation",
+  "zakat": "Zakat",
+  "sadaqah": "Sadaqah",
+  "construction": "Construction",
+  "education": "Education",
+  "emergency_relief": "Emergency Relief",
+  "friday_box": "Friday Collection",
+  "other": "Other",
+
+  "cash": "Cash",
+  "bkash": "bKash",
+  "nagad": "Nagad",
+  "bank": "Bank Transfer",
+
+  "paid": "Paid",
+  "pending": "Pending",
+  "failed": "Failed",
+  "refunded": "Refunded"
+}

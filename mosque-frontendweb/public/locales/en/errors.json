@@ -1,0 +1,13 @@
+{
+  "required_field": "This field is required",
+  "invalid_email": "Invalid email address",
+  "payment_failed": "Payment failed",
+  "month_already_paid": "Month already paid",
+  "slot_not_available": "Slot not available",
+  "login_failed": "Login failed",
+  "registration_failed": "Registration failed",
+  "failed": "Something went wrong",
+  "upload_failed": "Upload failed",
+  "booking_failed": "Booking failed",
+  "cannot_delete_self": "Cannot delete your own account"
+}

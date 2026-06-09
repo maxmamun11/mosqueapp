@@ -1,0 +1,19 @@
+{
+  "announcements": "ঘোষণা",
+  "community_notices": "সামাজিক বিজ্ঞপ্তি",
+  "new_announcement": "নতুন ঘোষণা",
+  "announcement_published": "ঘোষণা প্রকাশিত হয়েছে!",
+  "no_announcements": "এখনো কোনো ঘোষণা নেই",
+  "title": "শিরোনাম",
+  "content": "বিষয়বস্তু",
+  "target_audience": "লক্ষ্য দর্শক",
+  "everyone": "সবাই",
+  "publish_announcement": "ঘোষণা প্রকাশ করুন",
+  "title_placeholder": "গুরুত্বপূর্ণ বিজ্ঞপ্তি",
+  "content_placeholder": "আপনার ঘোষণা লিখুন...",
+
+  "admin": "অ্যাডমিন",
+  "finance": "অর্থ বিভাগ",
+  "imam": "ইমাম",
+  "member": "সদস্যবৃন্দ"
+}

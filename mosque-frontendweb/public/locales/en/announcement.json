@@ -1,0 +1,19 @@
+{
+  "announcements": "Announcements",
+  "community_notices": "Community notices",
+  "new_announcement": "New Announcement",
+  "announcement_published": "Announcement published!",
+  "no_announcements": "No announcements yet",
+  "title": "Title",
+  "content": "Content",
+  "target_audience": "Target Audience",
+  "everyone": "Everyone",
+  "publish_announcement": "Publish Announcement",
+  "title_placeholder": "Important Notice",
+  "content_placeholder": "Write your announcement...",
+
+  "admin": "Admin",
+  "finance": "Finance",
+  "imam": "Imam",
+  "member": "Members"
+}

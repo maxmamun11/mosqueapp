@@ -1,0 +1,37 @@
+{
+  "donation_ledger": "দানের খাতা",
+  "recent_contributions": "মসজিদে সাম্প্রতিক দান",
+  "all_donations": "সকল দান",
+  "my_donations": "আমার দান",
+  "donation_history": "দানের ইতিহাস",
+  "your_donation_history": "আপনার দানের ইতিহাস",
+  "new_donation": "নতুন দান",
+  "donor": "দাতা",
+  "donor_name": "দাতার নাম",
+  "amount_bdt": "পরিমাণ (টাকা)",
+  "no_donations_yet": "এখনো কোনো দান নেই",
+  "submit_donation": "দান জমা দিন",
+  "donation_recorded": "দান নথিভুক্ত হয়েছে!",
+  "general_donation_placeholder": "সাধারণ দান",
+
+  "monthly_donation": "মাসিক দান",
+  "food_sponsorship": "খাবার স্পনসর",
+  "general_donation": "সাধারণ দান",
+  "zakat": "যাকাত",
+  "sadaqah": "সদকা",
+  "construction": "নির্মাণ",
+  "education": "শিক্ষা",
+  "emergency_relief": "জরুরি সহায়তা",
+  "friday_box": "জুমার সংগ্রহ",
+  "other": "অন্যান্য",
+
+  "cash": "নগদ",
+  "bkash": "বিকাশ",
+  "nagad": "নগদ",
+  "bank": "ব্যাংক ট্রান্সফার",
+
+  "paid": "পরিশোধিত",
+  "pending": "অপেক্ষমাণ",
+  "failed": "ব্যর্থ",
+  "refunded": "ফেরত দেওয়া"
+}
